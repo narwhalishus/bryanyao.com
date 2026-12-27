@@ -4,7 +4,7 @@ Guidance for coding agents working in this repository.
 
 ## What this site is
 
-Bryan Yao's personal website, bryanyao.com: one page about who he is, what he researches and what he has built, for people who look him up. The look is ink drawings of robot arms passing an orange letter, in navy on cream.
+Bryan Yao's personal website, bryanyao.com: one page about who he is, what he researches and what he has built, for people who look him up. One still ink drawing, two robot arms drawing each other in navy and orange on cream, sits above a short bio and a list of projects. It stays low-key: few words, one heading, no performance figures and nothing to play with.
 
 Everything the visitor gets is in `site/`, as plain files. There is no build step and no dependency. Open `site/index.html` in a browser to see a change.
 
